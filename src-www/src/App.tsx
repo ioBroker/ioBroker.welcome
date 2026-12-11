@@ -104,7 +104,9 @@ export default class App extends React.Component<AppProps, AppState> {
             Sentry.init({
                 dsn: window.sentryDSN,
                 release: `iobroker.welcome@${props.adapterVersion}`,
-                integrations: [Sentry.dedupeIntegration()],
+                // Only the errors: without this filter Sentry adds its default integrations (dedupe is one of them)
+                // including the session tracking, which sends a request on every page load.
+                integrations: integrations => integrations.filter(integration => integration.name !== 'BrowserSession'),
             });
         }
 
