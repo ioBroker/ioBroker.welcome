@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "welcome",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "titleLang": {
       "en": "Welcome page",
       "de": "Willkommensseite",
@@ -16,6 +16,19 @@
       "zh-cn": "欢迎页面"
     },
     "news": {
+      "2.0.2": {
+        "en": "Copy mf-manifest.json for admin 8 custom component check (#153)\nSentry no longer sends a session on every page load (only errors are reported)",
+        "de": "Kopieren Sie mf-manifest.json für Admin 8 Custom (#153)\nSentry sendet nicht mehr bei jedem Seitenaufruf eine Sitzung (nur Fehler)",
+        "ru": "Скопируйте mf-manifest.json для проверки пользовательских компонентов admin 8 (#153)\nSentry больше не отправляет сеанс при каждой загрузке страницы (сообщается только об ошибках)",
+        "pt": "Copie mf-manifest.json para o admin 8 custom check (#153)\nO Sentry não envia mais uma sessão a cada página (só são relatados erros)",
+        "nl": "Kopieer mf-manifest.json voor de controle van aangepaste componenten in admin 8 (#153)\nSentry verstuurt niet langer een sessie bij elke pagina die wordt geladen (er worden alleen fouten gemeld)",
+        "fr": "Copiez mf-manifest.json pour Admin 8 Custom Component Check (#153)\nSentry n'envoie plus de session à chaque chargement (seules les erreurs sont signalées)",
+        "it": "Copia mf-manifest.json per admin 8 custom component check (#153)\nSentry non invia più una sessione a ogni pagina (segnala solo errori)",
+        "es": "Copie mf-manifest.json para Admin 8 Custom Component Check (#153)\nSentry ya no envía una sesión cada vez que se carga la página (solo informa de errores)",
+        "pl": "Skopiuj mf-manifest.json dla sprawdzania komponentów niestandardowych administratora 8 (#153)\nSentry nie wysyła już sesji przy każdym ładowaniu strony (zgłaszane są tylko błędy)",
+        "uk": "Скопіюйте mf-manifest.json для перевірки користувацьких компонентів адміністратора 8 (#153)\nSentry більше не надсилає сеанс при кожному завантаженні сторінки (повідомляються лише про помилки)",
+        "zh-cn": "复制 mf-manifest.json 进行管理员 8 自定义组件检查 (#153)\nSentry 不再在每次加载页面时发送会话（仅报告错误）"
+      },
       "2.0.1": {
         "en": "Added the option to answer ACME HTTP-01 challenges of the acme adapter",
         "de": "Es wurde die Option hinzugefügt, die ACME HTTP-01-Herausforderungen des ACME-Adapters zu beantworten.",
@@ -93,19 +106,6 @@
         "pl": "Poprawiony CI",
         "uk": "Виправлено CI",
         "zh-cn": "已更正 CI"
-      },
-      "0.3.0": {
-        "en": "Allowed adding own logo to the welcome screen",
-        "de": "Erlaubt, das eigene Logo auf dem Willkommensbildschirm hinzuzufügen",
-        "ru": "Разрешено добавление собственного логотипа на приветственный экран",
-        "pt": "Permite adicionar o próprio logotipo à tela de boas-vindas",
-        "nl": "Staat toe dat je eigen logo toevoegt aan het welkome scherm",
-        "fr": "Permet d'ajouter son propre logo à l'écran de bienvenue",
-        "it": "Consentito aggiungere il proprio logo alla schermata di benvenuto",
-        "es": "Permitido añadir su propio logotipo a la pantalla de bienvenida",
-        "pl": "Wszystko dodaje własne logo do ekranu powitalnego",
-        "uk": "Додайте власний логотип на екран",
-        "zh-cn": "允许在受欢迎的屏幕上增加自己的标志"
       }
     },
     "desc": {
