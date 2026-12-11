@@ -28,6 +28,9 @@ In this case, by opening of http://IP it will be immediately redirected to a spe
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+-   (@GermanBluefox) Reports the port it really listens on to the used resources of js-controller 8 (instead of the guessed one)
+
 ### 2.0.2 (2026-12-11)
 -   (@GermanBluefox) Copy mf-manifest.json for admin 8 custom component check (#153)
 -   (@GermanBluefox) Sentry no longer sends a session on every page load (only errors are reported)

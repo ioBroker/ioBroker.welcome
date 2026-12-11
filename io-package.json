@@ -132,6 +132,7 @@
     "readme": "https://github.com/ioBroker/ioBroker.welcome/blob/master/README.md",
     "enabled": true,
     "compact": true,
+    "declareUsedResources": true,
     "nogit": true,
     "keywords": [
       "welcome",
