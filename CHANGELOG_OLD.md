@@ -1,4 +1,9 @@
 # Older changes
+## 1.1.0 (2025-02-26)
+
+-   (@GermanBluefox) Adapter was migrated to TypeScript and vite
+-   (@GermanBluefox) Added support for websites with custom certificates
+
 ## 1.0.2 (2024-10-03)
 
 -   (@GermanBluefox) Updated packages

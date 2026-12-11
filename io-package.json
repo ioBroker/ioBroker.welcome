@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "welcome",
-    "version": "2.0.2",
+    "version": "2.0.3",
     "titleLang": {
       "en": "Welcome page",
       "de": "Willkommensseite",
@@ -16,6 +16,19 @@
       "zh-cn": "欢迎页面"
     },
     "news": {
+      "2.0.3": {
+        "en": "Reports the port it really listens on to the used resources of js-controller 8 (instead of the guessed one)",
+        "de": "Meldet den Port, der die genutzten Ressourcen von JS-Controller 8 abhört (statt erraten)",
+        "ru": "Сообщает, в каком порту он действительно прослушивает используемые ресурсы js-controller 8 (вместо угаданного)",
+        "pt": "Relata a porta que realmente escuta os recursos usados do js-controller 8 (em vez do adivinhado)",
+        "nl": "Meldt op welke poort het echt luistert naar de gebruikte bronnen van js-controller 8 (in plaats van naar de geraden bron)",
+        "fr": "Signale le port qui écoute vraiment les ressources utilisées par JS-Controller 8 (au lieu de deviner)",
+        "it": "Riporta la porta in cui ascolta le risorse usate di js-controller 8 (invece di quella indovinata)",
+        "es": "Informa del puerto en el que realmente escucha los recursos usados de js-controller 8 (en lugar del adivinado)",
+        "pl": "Zgłasza port, który naprawdę słucha używanych zasobów js-controller 8 (zamiast odgadnionego)",
+        "uk": "Повідомляє про порт, на який він дійсно слухає використані ресурси js-controller 8 (замість вгаданого)",
+        "zh-cn": "报告它真正监听的 js-controller 8 的已用资源（而不是猜中的端口）"
+      },
       "2.0.2": {
         "en": "Copy mf-manifest.json for admin 8 custom component check (#153)\nSentry no longer sends a session on every page load (only errors are reported)",
         "de": "Kopieren Sie mf-manifest.json für Admin 8 Custom (#153)\nSentry sendet nicht mehr bei jedem Seitenaufruf eine Sitzung (nur Fehler)",
@@ -93,19 +106,6 @@
         "pl": "Aktualizacja pakietów\nUżywany nowy eslint- config\nDodano obsługę plików SVG",
         "uk": "Оновлені пакети\nВикористовується новий eslint-config\nДодано підтримку файлів SVG",
         "zh-cn": "更新软件包\n使用的新 eslint 配置\n添加对 SVG 文件的支持"
-      },
-      "1.0.1": {
-        "en": "Corrected CI",
-        "de": "Korrigiertes CI",
-        "ru": "Исправлено CI",
-        "pt": "CI corrigido",
-        "nl": "Gecorrigeerde CI",
-        "fr": "IC corrigé",
-        "it": "Corretto CI",
-        "es": "CI corregido",
-        "pl": "Poprawiony CI",
-        "uk": "Виправлено CI",
-        "zh-cn": "已更正 CI"
       }
     },
     "desc": {

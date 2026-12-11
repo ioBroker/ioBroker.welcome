@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\" \\\"C:\\\\\\\\Users\\\\\\\\Denis Haev\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\claude\\\\\\\\s\\\\\\\\370622818562\\\\\\\\scratchpad\\\\\\\\wt-welcome\\\\\\\\src-admin\\\\\\\\node_modules\\\\\\\\typescript\\\\\\\\bin\\\\\\\\tsc\\\" --project \\\"C:\\\\\\\\Users\\\\\\\\Denis Haev\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\claude\\\\\\\\s\\\\\\\\370622818562\\\\\\\\scratchpad\\\\\\\\wt-welcome\\\\\\\\src-admin\\\\\\\\node_modules\\\\\\\\.federation\\\\\\\\tsconfig.327792835efdcb76b64475fdd18af5fc.json\\\"\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\" \\\"C:\\\\\\\\Users\\\\\\\\Denis Haev\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\claude\\\\\\\\s\\\\\\\\370622818562\\\\\\\\scratchpad\\\\\\\\wt-welcome\\\\\\\\src-admin\\\\\\\\node_modules\\\\\\\\typescript\\\\\\\\bin\\\\\\\\tsc\\\" --project \\\"C:\\\\\\\\Users\\\\\\\\Denis Haev\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\claude\\\\\\\\s\\\\\\\\370622818562\\\\\\\\scratchpad\\\\\\\\wt-welcome\\\\\\\\src-admin\\\\\\\\node_modules\\\\\\\\.federation\\\\\\\\tsconfig.694a30f178dfb75e27a866fbbcffb4fd.json\\\"\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" \"C:\\\\Users\\\\Denis Haev\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\370622818562\\\\scratchpad\\\\wt-welcome\\\\src-admin\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --project \"C:\\\\Users\\\\Denis Haev\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\370622818562\\\\scratchpad\\\\wt-welcome\\\\src-admin\\\\node_modules\\\\.federation\\\\tsconfig.327792835efdcb76b64475fdd18af5fc.json\""
+      "cmd": "\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" \"C:\\\\Users\\\\Denis Haev\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\370622818562\\\\scratchpad\\\\wt-welcome\\\\src-admin\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --project \"C:\\\\Users\\\\Denis Haev\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\370622818562\\\\scratchpad\\\\wt-welcome\\\\src-admin\\\\node_modules\\\\.federation\\\\tsconfig.694a30f178dfb75e27a866fbbcffb4fd.json\""
     },
-    "timestamp": 1796979847667
+    "timestamp": 1796993424131
   }
 }

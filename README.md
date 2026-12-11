@@ -28,7 +28,7 @@ In this case, by opening of http://IP it will be immediately redirected to a spe
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 2.0.3 (2026-12-11)
 -   (@GermanBluefox) Reports the port it really listens on to the used resources of js-controller 8 (instead of the guessed one)
 
 ### 2.0.2 (2026-12-11)
@@ -43,11 +43,6 @@ In this case, by opening of http://IP it will be immediately redirected to a spe
 
 ### 1.1.1 (2025-11-15)
 -   (@GermanBluefox) Migrated an admin component to TypeScript and vite
-
-### 1.1.0 (2025-02-26)
-
--   (@GermanBluefox) Adapter was migrated to TypeScript and vite
--   (@GermanBluefox) Added support for websites with custom certificates
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
