@@ -34,7 +34,7 @@
     "@iobroker/testing": "^6.3.4",
     "@types/express": "^5.0.6",
     "colorette": "^2.0.20",
-    "puppeteer": "^25.17.0",
+    "puppeteer": "^26.1.0",
     "typescript": "~6.0.3"
   },
   "bugs": {
