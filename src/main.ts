@@ -292,9 +292,7 @@ export class WelcomeAdapter extends Adapter {
             .then(returnedServer => (this.webServer = returnedServer))
             .catch(err => {
                 this.log.error(`Failed to initWebServer: ${err}`);
-                this.terminate
-                    ? this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION)
-                    : process.exit(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
+                this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
             });
     }
 
@@ -387,25 +385,19 @@ export class WelcomeAdapter extends Adapter {
                 server.server = await webserver.init();
             } catch (err) {
                 this.log.error(`Cannot create web-server: ${err}`);
-                this.terminate
-                    ? this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION)
-                    : process.exit(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
+                this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
                 return null;
             }
             if (!server.server) {
                 this.log.error(`Cannot create web-server`);
-                this.terminate
-                    ? this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION)
-                    : process.exit(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
+                this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
                 return null;
             }
 
             server.server.__server = server;
         } else {
             this.log.error('port missing');
-            this.terminate
-                ? this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION)
-                : process.exit(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
+            this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
         }
 
         if (server.server) {
@@ -422,9 +414,7 @@ export class WelcomeAdapter extends Adapter {
                     this.log.error(`Cannot start server on ${settings.bind || '0.0.0.0'}:${serverPort}: ${e}`);
                 }
                 if (!serverListening) {
-                    this.terminate
-                        ? this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION)
-                        : process.exit(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
+                    this.terminate(EXIT_CODES.ADAPTER_REQUESTED_TERMINATION);
                 }
             });
 

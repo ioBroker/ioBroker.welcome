@@ -28,6 +28,9 @@ In this case, by opening of http://IP it will be immediately redirected to a spe
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Removed the outdated fallback to `process.exit()`: the adapter always ends via `terminate()`
+
 ### 2.0.3 (2026-12-11)
 -   (@GermanBluefox) Reports the port it really listens on to the used resources of js-controller 8 (instead of the guessed one)
 
